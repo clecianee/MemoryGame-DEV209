@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+  background-image: url("background.png");
+  background-repeat: repeat;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+/* Game board */
+.panel {
+  width: 360px;
+  background: #FEE7F1;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  padding: 28px 26px;
+  text-align: center;
+}
+
+/* game title */
+.title {
+  margin: 0 0 18px 0;
+  font-size: 36px;
+  font-weight: 800;
+  color: #440320;
+}
+
+/* Controls row */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+/* main style */
+.select {
+  padding: 10px 12px;
+  border: 2px solid #440320;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 16px;
+  color: #440320;
+  outline: none;
+  min-width: 160px;
+  text-align: center;
+}
+
+/* button */
+.btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  background: #440320;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover { filter: brightness(0.95); }
+.btn:active { transform: translateY(1px); }
+
+/* moves and time counter */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 38px;
+  font-weight: 800;
+  margin: 10px 0 18px;
+  font-size: 18px;
+}
+
+/* grid */
+.grid {
+  display: grid;
+  justify-content: center;
+  gap: 16px;
+  margin: 0 auto;
+}
+
+/* cards' shape */
+.card {
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 20px;
+  display: grid;
+  place-items: center;
+  transition: transform 0.08s ease;
+}
+
+.card:active { transform: translateY(1px); }
+
+/* cards facing down */
+.card.down {
+  background: #F863A6;
+  color: transparent; /* this hides the text when cards are facing down */
+}
+
+/* cards facing up */
+.card.up {
+  background: #d3618c;
+  color: #440320;
+}
+
+/* found pairs; stay up color */
+.card.matched {
+  background: #440320;
+  color: #d3618c;
+  cursor: default;
+  opacity: 0.95;
+}
+
+/* message */
+.message {
+  margin: 16px 0 0;
+  font-size: 14px;
+  color: #555;
+}

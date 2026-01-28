@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="panel">
+      <h1 class="title">Memory Game</h1>
+
+      <div class="controls">
+        <select id="difficulty" class="select" aria-label="Difficulty">
+          <option value="4x4" selected>Easy (4x4)</option> // game page starts with 'easy'
+          <option value="4x5">Medium (4x5)</option>
+          <option value="6x6">Hard (6x6)</option>
+        </select>
+
+        <button id="newGame" class="btn">New Game</button>
+      </div>
+
+      <div class="stats" aria-label="Game stats">
+        <div>Moves: <span id="moves">0</span></div>
+        <div>Time: <span id="time">00:00</span></div>
+      </div>
+
+      <div id="grid" class="grid" role="grid" aria-label="Memory grid"></div>
+
+      <p id="message" class="message">Click two cards and match!</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
